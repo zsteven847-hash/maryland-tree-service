@@ -412,64 +412,34 @@
           </div>
         </div>
 
-        <form id="hero-estimate-form" class="grid grid-cols-1 md:grid-cols-2 gap-4" novalidate>
-          
-          <!-- Name Field -->
-          <div class="col-span-1">
-            <label for="hero-name" class="block font-caption text-xs font-bold text-on-surface-variant mb-1 uppercase tracking-wider">Your Full Name <span class="text-error">*</span></label>
-            <input id="hero-name" name="name" required class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-3 font-body-md text-on-surface focus:bg-white" placeholder="e.g. John Doe" type="text"/>
-          </div>
+        <!-- GoHighLevel Embedded Form Container -->
+        <div class="w-full min-h-[700px] overflow-hidden rounded-lg">
+          <iframe
+              src="https://api.leadconnectorhq.com/widget/form/A9R0qiiNBvfJP7ke3UrP"
+              style="width:100%;height:100%;border:none;border-radius:8px;min-height:700px;"
+              id="inline-A9R0qiiNBvfJP7ke3UrP" 
+              data-layout="{'id':'INLINE'}"
+              data-trigger-type="alwaysShow"
+              data-trigger-value=""
+              data-activation-type="alwaysActivated"
+              data-activation-value=""
+              data-deactivation-type="neverDeactivate"
+              data-deactivation-value=""
+              data-form-name="Tree Service - Free Estimate"
+              data-height="1034"
+              data-layout-iframe-id="inline-A9R0qiiNBvfJP7ke3UrP"
+              data-form-id="A9R0qiiNBvfJP7ke3UrP"
+              data-cookie-consent="true"
+              data-cookie-consent-provider="auto"
+              title="Tree Service - Free Estimate">
+          </iframe>
+          <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+        </div>
 
-          <!-- Phone Field -->
-          <div class="col-span-1">
-            <label for="hero-phone" class="block font-caption text-xs font-bold text-on-surface-variant mb-1 uppercase tracking-wider">Phone Number <span class="text-error">*</span></label>
-            <input id="hero-phone" name="phone" type="tel" required class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-3 font-body-md text-on-surface focus:bg-white" placeholder="(240) 000-0000"/>
-          </div>
-
-          <!-- Location / ZIP Field -->
-          <div class="col-span-1">
-            <label for="hero-location" class="block font-caption text-xs font-bold text-on-surface-variant mb-1 uppercase tracking-wider">ZIP Code / City in Maryland <span class="text-error">*</span></label>
-            <input id="hero-location" name="location" required class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-3 font-body-md text-on-surface focus:bg-white" placeholder="e.g. 21401 or Bethesda" type="text"/>
-          </div>
-
-          <!-- Service Needed Field -->
-          <div class="col-span-1">
-            <label for="hero-service" class="block font-caption text-xs font-bold text-on-surface-variant mb-1 uppercase tracking-wider">Primary Service Needed <span class="text-error">*</span></label>
-            <div class="relative">
-              <select id="hero-service" name="service" class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-3 font-body-md text-on-surface appearance-none focus:bg-white pr-10">
-                <option value="Tree Removal">Tree Removal</option>
-                <option value="Trimming &amp; Pruning">Trimming &amp; Pruning</option>
-                <option value="Emergency Storm Service">Emergency Storm Service (24/7)</option>
-                <option value="Stump Grinding">Stump Grinding</option>
-                <option value="Crane Tree Removal">Crane Tree Removal</option>
-                <option value="Lot &amp; Land Clearing">Lot &amp; Land Clearing</option>
-                <option value="Other Tree Service">Other Tree Care / Inspection</option>
-              </select>
-              <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-gray">
-                <span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Optional Tree Description / Notes -->
-          <div class="col-span-1 md:col-span-2">
-            <label for="hero-notes" class="block font-caption text-xs font-bold text-on-surface-variant mb-1 uppercase tracking-wider">Brief Details / Tree Description (Optional)</label>
-            <textarea id="hero-notes" name="notes" rows="2" class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-2.5 font-body-md text-on-surface focus:bg-white" placeholder="e.g., Large oak tree leaning over driveway, need branch trimming near roof..."></textarea>
-          </div>
-
-          <!-- Submit Button -->
-          <div class="col-span-1 md:col-span-2 mt-2">
-            <button type="submit" class="w-full bg-safety-orange text-white font-label-bold text-base md:text-lg py-4 rounded-lg font-bold btn-action-shadow hover:brightness-110 active:scale-[0.99] transition-all text-center flex items-center justify-center gap-2 uppercase tracking-wider">
-              <span class="material-symbols-outlined" data-icon="send">send</span>
-              Request My Free Estimate
-            </button>
-            <p class="text-center text-xs text-on-surface-variant mt-3 flex items-center justify-center gap-2">
-              <span class="material-symbols-outlined text-deep-hunter-green text-[16px]" data-icon="lock">lock</span>
-              <span>100% Free &amp; No-Obligation • No Spam Guarantee • Licensed &amp; Insured</span>
-            </p>
-          </div>
-
-        </form>
+        <p class="text-center text-xs text-on-surface-variant mt-4 flex items-center justify-center gap-2 border-t border-outline-variant/10 pt-3">
+          <span class="material-symbols-outlined text-deep-hunter-green text-[16px]" data-icon="lock">lock</span>
+          <span>100% Free &amp; No-Obligation • No Spam Guarantee • Licensed &amp; Insured</span>
+        </p>
       </div>
     </section>
 
@@ -1144,115 +1114,6 @@
 
     </div>
   </aside>
-
-  <!-- ========================================================================= -->
-  <!-- Interactive Quick Estimate Modal -->
-  <!-- ========================================================================= -->
-  <div id="estimate-modal" class="modal-backdrop fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="modal-content bg-surface border border-slate-gray/20 rounded-2xl w-full max-w-lg shadow-2xl p-6 sm:p-8 relative max-h-[92vh] overflow-y-auto">
-      
-      <!-- Close Button -->
-      <button data-close-modal class="absolute top-4 right-4 text-on-surface-variant hover:text-primary p-1.5 rounded-full hover:bg-surface-container transition-colors" aria-label="Close estimate modal">
-        <span class="material-symbols-outlined text-2xl" data-icon="close">close</span>
-      </button>
-
-      <div class="mb-4">
-        <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-safety-orange/10 text-safety-orange font-bold text-xs uppercase tracking-wider mb-2">
-          <span class="material-symbols-outlined text-sm" data-icon="bolt">bolt</span> Quick 30-Sec Quote
-        </div>
-        <h3 class="font-headline-md text-xl sm:text-2xl font-bold text-primary">Get Your Free Tree Estimate</h3>
-        <p class="text-xs sm:text-sm text-on-surface-variant mt-1">Our certified team responds quickly with upfront, transparent pricing.</p>
-      </div>
-
-      <form id="modal-estimate-form" class="space-y-3" novalidate>
-        
-        <div>
-          <label for="modal-name" class="block text-xs font-bold text-on-surface-variant uppercase mb-1">Your Full Name <span class="text-error">*</span></label>
-          <input id="modal-name" name="name" required type="text" placeholder="e.g. John Smith" class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-2.5 text-sm text-on-surface focus:bg-white"/>
-        </div>
-
-        <div>
-          <label for="modal-phone" class="block text-xs font-bold text-on-surface-variant uppercase mb-1">Phone Number <span class="text-error">*</span></label>
-          <input id="modal-phone" name="phone" required type="tel" placeholder="(240) 000-0000" class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-2.5 text-sm text-on-surface focus:bg-white"/>
-        </div>
-
-        <div>
-          <label for="modal-location" class="block text-xs font-bold text-on-surface-variant uppercase mb-1">Maryland City or ZIP <span class="text-error">*</span></label>
-          <input id="modal-location" name="location" required type="text" placeholder="e.g. 21401 or Bethesda" class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-2.5 text-sm text-on-surface focus:bg-white"/>
-        </div>
-
-        <div>
-          <label for="modal-service-select" class="block text-xs font-bold text-on-surface-variant uppercase mb-1">Service Needed <span class="text-error">*</span></label>
-          <div class="relative">
-            <select id="modal-service-select" name="service" class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-2.5 text-sm text-on-surface appearance-none focus:bg-white pr-10">
-              <option value="Tree Removal">Tree Removal</option>
-              <option value="Trimming &amp; Pruning">Trimming &amp; Pruning</option>
-              <option value="Emergency Storm Service">Emergency Storm Service (24/7)</option>
-              <option value="Stump Grinding">Stump Grinding</option>
-              <option value="Crane Tree Removal">Crane Tree Removal</option>
-              <option value="Lot &amp; Land Clearing">Lot &amp; Land Clearing</option>
-              <option value="Other Tree Service">Other Tree Care</option>
-            </select>
-            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-slate-gray">
-              <span class="material-symbols-outlined" data-icon="expand_more">expand_more</span>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <label for="modal-notes" class="block text-xs font-bold text-on-surface-variant uppercase mb-1">Project Notes (Optional)</label>
-          <textarea id="modal-notes" name="notes" rows="2" placeholder="Tell us about the tree location, hazards, or timing..." class="w-full bg-surface border border-slate-gray/20 rounded-lg px-4 py-2 text-sm text-on-surface focus:bg-white"></textarea>
-        </div>
-
-        <button type="submit" class="w-full bg-safety-orange text-white font-label-bold text-sm sm:text-base py-3.5 rounded-lg font-bold btn-action-shadow hover:brightness-110 active:scale-[0.99] transition-all uppercase tracking-wider flex items-center justify-center gap-2 mt-2">
-          <span class="material-symbols-outlined text-lg" data-icon="send">send</span>
-          Submit Estimate Request
-        </button>
-
-        <div class="pt-2 text-center text-xs text-on-surface-variant">
-          Or call immediately for 24/7 emergency dispatch: <a href="tel:2405550199" class="text-deep-hunter-green font-bold hover:underline">(240) 555-0199</a>
-        </div>
-
-      </form>
-
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- Success Confirmation Modal -->
-  <!-- ========================================================================= -->
-  <div id="success-modal" class="modal-backdrop fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="modal-content bg-surface border border-slate-gray/20 rounded-2xl w-full max-w-md shadow-2xl p-6 sm:p-8 text-center relative">
-      
-      <div class="w-16 h-16 rounded-full bg-green-100 text-deep-hunter-green flex items-center justify-center mx-auto mb-4">
-        <span class="material-symbols-outlined text-4xl" data-icon="check_circle">check_circle</span>
-      </div>
-
-      <h3 class="font-headline-md text-2xl font-bold text-primary mb-2">Estimate Request Received!</h3>
-      
-      <p class="text-sm text-on-surface-variant mb-6 leading-relaxed">
-        Thank you, <strong id="success-customer-name" class="text-primary">Valued Customer</strong>. An arborist from Maryland Tree Service will contact you at <strong id="success-customer-phone" class="text-primary"></strong> within 15 minutes to confirm details.
-      </p>
-
-      <div class="bg-surface-container-low p-4 rounded-xl border border-outline-variant/20 mb-6 text-xs text-left text-on-surface-variant">
-        <strong class="block text-primary text-sm font-bold mb-1 flex items-center gap-1">
-          <span class="material-symbols-outlined text-error text-base" data-icon="bolt">bolt</span> Need immediate tree assistance?
-        </strong>
-        If a fallen tree is threatening your roof, driveway, or power lines, call our 24/7 priority line directly right now.
-      </div>
-
-      <div class="space-y-3">
-        <a href="tel:2405550199" class="w-full bg-deep-hunter-green text-white font-bold py-3.5 rounded-lg flex items-center justify-center gap-2 shadow hover:brightness-110 transition-all text-sm uppercase tracking-wide">
-          <span class="material-symbols-outlined" data-icon="call">call</span>
-          Call Now: (240) 555-0199
-        </a>
-        <button id="success-close-btn" class="w-full bg-surface-container hover:bg-surface-container-high text-on-surface font-semibold py-2.5 rounded-lg transition-colors text-sm">
-          Done
-        </button>
-      </div>
-
-    </div>
-  </div>
 
   <!-- Main Application Script -->
   <script src="js/app.js"></script>
