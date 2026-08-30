@@ -1,13 +1,40 @@
-/* Custom Styles & Performance Enhancements */
+/* =========================================================================
+   Maryland Tree Service - Premium Natural Forest Green Theme
+   Colors:
+   - Primary Forest Green: #1F4D3A
+   - Dark Forest Green (Hover): #163A2C
+   - Secondary Natural Green: #3E6B4F
+   - Light Sage: #EAF2EC
+   - Soft Green Accent: #D8E8DC
+   - Dark Charcoal: #1F2933
+   - Muted Charcoal: #4B5563
+   - Off-White: #F8F9F6
+   - White: #FFFFFF
+   ========================================================================= */
+
+:root {
+  --primary-forest: #1F4D3A;
+  --forest-dark: #163A2C;
+  --secondary-green: #3E6B4F;
+  --light-sage: #EAF2EC;
+  --soft-green-accent: #D8E8DC;
+  --dark-charcoal: #1F2933;
+  --muted-charcoal: #4B5563;
+  --off-white: #F8F9F6;
+  --white: #FFFFFF;
+}
+
 html {
   scroll-behavior: smooth;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--off-white);
+  color: var(--dark-charcoal);
 }
 
 body {
-  background-color: #f8f9fa;
-  color: #191c1d;
+  background-color: var(--off-white);
+  color: var(--dark-charcoal);
   min-height: 100vh;
 }
 
@@ -22,50 +49,54 @@ body {
   font-variation-settings: 'FILL' 1;
 }
 
-/* Form Input & Select Polish */
-input, select, textarea {
-  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+/* Primary Forest Green Buttons */
+.btn-forest {
+  background-color: #1F4D3A;
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px -2px rgba(31, 77, 58, 0.4);
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-input:focus, select:focus, textarea:focus {
-  outline: none;
-  border-color: #2F4F4F !important;
-  box-shadow: 0 0 0 3px rgba(47, 79, 79, 0.18) !important;
-}
-
-input.is-invalid, select.is-invalid, textarea.is-invalid {
-  border-color: #ba1a1a !important;
-  box-shadow: 0 0 0 3px rgba(186, 26, 26, 0.18) !important;
-}
-
-/* Button Elevation & Tactile Animations */
-.btn-action-shadow {
-  box-shadow: 0 4px 15px -3px rgba(255, 87, 34, 0.4);
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.btn-action-shadow:hover {
+.btn-forest:hover {
+  background-color: #163A2C;
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px -3px rgba(255, 87, 34, 0.5);
+  box-shadow: 0 8px 20px -3px rgba(31, 77, 58, 0.5);
 }
 
-.btn-action-shadow:active {
+.btn-forest:active {
   transform: translateY(0);
-  box-shadow: 0 2px 8px -2px rgba(255, 87, 34, 0.4);
+  box-shadow: 0 2px 8px -2px rgba(31, 77, 58, 0.35);
 }
 
-.btn-green-shadow {
-  box-shadow: 0 4px 15px -3px rgba(47, 79, 79, 0.35);
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+/* Secondary Green Call Buttons */
+.btn-secondary-green {
+  background-color: #3E6B4F;
+  color: #FFFFFF;
+  box-shadow: 0 4px 14px -2px rgba(62, 107, 79, 0.3);
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.btn-green-shadow:hover {
+.btn-secondary-green:hover {
+  background-color: #2D523B;
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px -3px rgba(47, 79, 79, 0.45);
+  box-shadow: 0 8px 20px -3px rgba(62, 107, 79, 0.45);
 }
 
-.btn-green-shadow:active {
+.btn-secondary-green:active {
   transform: translateY(0);
+}
+
+/* Outline Forest Button */
+.btn-outline-forest {
+  border: 2px solid #1F4D3A;
+  color: #1F4D3A;
+  background-color: transparent;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-forest:hover {
+  background-color: #EAF2EC;
+  color: #163A2C;
 }
 
 /* Card Hover Elevation */
@@ -75,8 +106,35 @@ input.is-invalid, select.is-invalid, textarea.is-invalid {
 
 .service-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.08);
-  border-color: rgba(47, 79, 79, 0.35);
+  box-shadow: 0 14px 28px -6px rgba(31, 77, 58, 0.12);
+  border-color: #3E6B4F !important;
+}
+
+/* Trust Badges */
+.badge-sage {
+  background-color: #EAF2EC;
+  color: #1F4D3A;
+  border: 1px solid #D8E8DC;
+}
+
+/* Accordion Smooth Height */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), padding 0.35s ease;
+}
+
+.accordion-item.is-active .accordion-content {
+  max-height: 500px;
+}
+
+.accordion-item.is-active .accordion-icon {
+  transform: rotate(180deg);
+  color: #1F4D3A;
+}
+
+.accordion-icon {
+  transition: transform 0.3s ease, color 0.3s ease;
 }
 
 /* Pulse animation for 24/7 Emergency indicators */
@@ -95,50 +153,6 @@ input.is-invalid, select.is-invalid, textarea.is-invalid {
   animation: emergency-pulse 2s infinite ease-in-out;
 }
 
-/* Modal Transitions */
-.modal-backdrop {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transition: opacity 0.25s ease, visibility 0.25s ease;
-}
-
-.modal-backdrop.is-open {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-}
-
-.modal-content {
-  transform: scale(0.95) translateY(15px);
-  opacity: 0;
-  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
-}
-
-.modal-backdrop.is-open .modal-content {
-  transform: scale(1) translateY(0);
-  opacity: 1;
-}
-
-/* Accordion Smooth Height */
-.accordion-content {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), padding 0.35s ease;
-}
-
-.accordion-item.is-active .accordion-content {
-  max-height: 500px;
-}
-
-.accordion-item.is-active .accordion-icon {
-  transform: rotate(180deg);
-}
-
-.accordion-icon {
-  transition: transform 0.3s ease;
-}
-
 /* Mobile Sticky Bar Safe Area */
 .mobile-sticky-bar {
   padding-bottom: env(safe-area-inset-bottom, 0px);
@@ -150,14 +164,14 @@ input.is-invalid, select.is-invalid, textarea.is-invalid {
 }
 
 ::-webkit-scrollbar-track {
-  background: #f1f3f4;
+  background: #F8F9F6;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #c2c8c3;
+  background: #D8E8DC;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #727875;
+  background: #3E6B4F;
 }
