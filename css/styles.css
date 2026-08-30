@@ -1,0 +1,163 @@
+/* Custom Styles & Performance Enhancements */
+html {
+  scroll-behavior: smooth;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #191c1d;
+  min-height: 100vh;
+}
+
+/* Material Symbols Variable Font Settings */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+.material-symbols-outlined.fill {
+  font-variation-settings: 'FILL' 1;
+}
+
+/* Form Input & Select Polish */
+input, select, textarea {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: #2F4F4F !important;
+  box-shadow: 0 0 0 3px rgba(47, 79, 79, 0.18) !important;
+}
+
+input.is-invalid, select.is-invalid, textarea.is-invalid {
+  border-color: #ba1a1a !important;
+  box-shadow: 0 0 0 3px rgba(186, 26, 26, 0.18) !important;
+}
+
+/* Button Elevation & Tactile Animations */
+.btn-action-shadow {
+  box-shadow: 0 4px 15px -3px rgba(255, 87, 34, 0.4);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-action-shadow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -3px rgba(255, 87, 34, 0.5);
+}
+
+.btn-action-shadow:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px -2px rgba(255, 87, 34, 0.4);
+}
+
+.btn-green-shadow {
+  box-shadow: 0 4px 15px -3px rgba(47, 79, 79, 0.35);
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-green-shadow:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -3px rgba(47, 79, 79, 0.45);
+}
+
+.btn-green-shadow:active {
+  transform: translateY(0);
+}
+
+/* Card Hover Elevation */
+.service-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.08);
+  border-color: rgba(47, 79, 79, 0.35);
+}
+
+/* Pulse animation for 24/7 Emergency indicators */
+@keyframes emergency-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.03);
+  }
+}
+
+.animate-emergency-pulse {
+  animation: emergency-pulse 2s infinite ease-in-out;
+}
+
+/* Modal Transitions */
+.modal-backdrop {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.modal-content {
+  transform: scale(0.95) translateY(15px);
+  opacity: 0;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease;
+}
+
+.modal-backdrop.is-open .modal-content {
+  transform: scale(1) translateY(0);
+  opacity: 1;
+}
+
+/* Accordion Smooth Height */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), padding 0.35s ease;
+}
+
+.accordion-item.is-active .accordion-content {
+  max-height: 500px;
+}
+
+.accordion-item.is-active .accordion-icon {
+  transform: rotate(180deg);
+}
+
+.accordion-icon {
+  transition: transform 0.3s ease;
+}
+
+/* Mobile Sticky Bar Safe Area */
+.mobile-sticky-bar {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f3f4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c2c8c3;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #727875;
+}
